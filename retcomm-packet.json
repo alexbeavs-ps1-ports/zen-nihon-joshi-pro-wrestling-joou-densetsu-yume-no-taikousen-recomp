@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-psx",
+  "name": "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-recomp",
+  "rom_identity": {
+    "crc32": [
+      "22dea62e"
+    ],
+    "md5": [
+      "ea56a7ba699d96136b17ed05f49982b2"
+    ],
+    "sha1": [
+      "1c1ccdadcfccf071559a82522822c092035499d3"
+    ],
+    "disc_serials": [
+      "SLPS-01475"
+    ],
+    "sizes": [
+      364044912
+    ],
+    "filenames": [
+      "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (Japan).cue",
+      "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (Japan) (Track 1).bin"
+    ],
+    "track_counts": [
+      2
+    ],
+    "disc_fps": [
+      "d62d714dd4e0c8d2c5bdcd1955f941b539c9e54dff79c1aa9a7b10e838c8cbe9"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH5500.BIN",
+    "profile": "SCPH5500",
+    "crc32": [
+      "ff3eeb8c"
+    ],
+    "md5": [
+      "8dd7d5296a650fac7319bce665a6a53c"
+    ],
+    "sha1": [
+      "b05def971d8ec59f346f2d9ac21fb742e3eb6917"
+    ],
+    "sha256": [
+      "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH5500.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-*-windows-x64.zip",
+      "linux-x64": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-*-linux-x64.zip",
+      "macos-arm64": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-*-macos-arm64.zip",
+      "macos-x64": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "zen_nihon_joshi_pro_wrestling_joou_densetsu_yume_no_taikousen.exe",
+    "linux": "zen_nihon_joshi_pro_wrestling_joou_densetsu_yume_no_taikousen",
+    "macos": "zen_nihon_joshi_pro_wrestling_joou_densetsu_yume_no_taikousen"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

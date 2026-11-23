@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen",
+    "id": "SLPS-01475",
+    "boot_exe": "SLPS_014.75"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Japan",
+    "players": 2
+  },
+  "rom_identity": {
+    "cue_name": "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (Japan).cue",
+    "bin_name": "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (Japan) (Track 1).bin",
+    "track_counts": [
+      2
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 364044912,
+      "md5": "ea56a7ba699d96136b17ed05f49982b2",
+      "sha1": "1c1ccdadcfccf071559a82522822c092035499d3",
+      "crc32": "22dea62e"
+    },
+    "disc_fp": "d62d714dd4e0c8d2c5bdcd1955f941b539c9e54dff79c1aa9a7b10e838c8cbe9"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x800183F8",
+    "text_size": "0x00037800",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 553,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

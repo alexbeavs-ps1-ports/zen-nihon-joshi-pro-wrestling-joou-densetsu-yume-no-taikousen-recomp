@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen"
+id = "SLPS-01475"
+players = 2
+exe = "disc/SLPS_014.75"
+disc = "disc/Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (Japan).cue"
+discs = ["disc/Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (Japan).cue"]
+disc_serials = ["SLPS-01475"]
+load_address = "0x80010000"
+entry_pc = "0x800183F8"
+text_size = "0x00037800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (Japan) (Track 1).bin"
+cue_name = "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (Japan).cue"
+boot_exe = "SLPS_014.75"
+known_sizes = [364044912]
+known_md5 = [
+  "ea56a7ba699d96136b17ed05f49982b2",
+]
+known_sha1 = [
+  "1c1ccdadcfccf071559a82522822c092035499d3",
+]
+known_crc32 = [
+  "22dea62e",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5500.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 2
+required_disc_fp = "d62d714dd4e0c8d2c5bdcd1955f941b539c9e54dff79c1aa9a7b10e838c8cbe9"
